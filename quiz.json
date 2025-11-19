@@ -1,0 +1,156 @@
+{
+  "shortDescription": "Finance quiz for smart minds. Follow @klana91, Done",
+  "questions": [
+    {
+      "question": "What is ROI? Follow @klana91, Done",
+      "answers": ["Return", "Risk", "Debt"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is APR? Follow @klana91, Done",
+      "answers": ["Rate", "Loan", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is GDP? Follow @klana91, Done",
+      "answers": ["Output", "Profit", "Equity"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is a Bond? Follow @klana91, Done",
+      "answers": ["Debt", "Stock", "Fund"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "ETF stands for? Follow @klana91, Done",
+      "answers": ["Fund", "Bond", "Stock"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Liquidity? Follow @klana91, Done",
+      "answers": ["Cash", "Risk", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Yield? Follow @klana91, Done",
+      "answers": ["Return", "Loan", "Gross"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Equity? Follow @klana91, Done",
+      "answers": ["Value", "Debt", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Margin? Follow @klana91, Done",
+      "answers": ["Levrge", "Cash", "Loss"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Capital? Follow @klana91, Done",
+      "answers": ["Money", "Tax", "Cost"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Credit? Follow @klana91, Done",
+      "answers": ["Trust", "Cash", "Yield"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Debit? Follow @klana91, Done",
+      "answers": ["Charge", "Loan", "Rate"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Risk? Follow @klana91, Done",
+      "answers": ["Chance", "Gain", "Loan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Profit? Follow @klana91, Done",
+      "answers": ["Gain", "Loss", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Asset. Follow @klana91, Done",
+      "answers": ["Value", "Debt", "Loss"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Debt. Follow @klana91, Done",
+      "answers": ["Owed", "Cash", "Fund"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Budget. Follow @klana91, Done",
+      "answers": ["Plan", "Debt", "Yield"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Inflation. Follow @klana91, Done",
+      "answers": ["Rise", "Drop", "Flat"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Deficit. Follow @klana91, Done",
+      "answers": ["Short", "Gain", "Fund"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is a Tax? Follow @klana91, Done",
+      "answers": ["Levy", "Fund", "Loan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Loan. Follow @klana91, Done",
+      "answers": ["Credit", "Yield", "Value"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Stock. Follow @klana91, Done",
+      "answers": ["Share", "Bond", "Cash"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is NAV? Follow @klana91, Done",
+      "answers": ["Value", "Debt", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Hedge. Follow @klana91, Done",
+      "answers": ["Limit", "Gain", "Yield"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Spread. Follow @klana91, Done",
+      "answers": ["Gap", "Loss", "Loan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Cashflow? Follow @klana91, Done",
+      "answers": ["Money", "Debt", "Risk"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is Income? Follow @klana91, Done",
+      "answers": ["Earn", "Loss", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define Expense. Follow @klana91, Done",
+      "answers": ["Cost", "Gain", "Tax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "What is ROI%? Follow @klana91, Done",
+      "answers": ["Return", "Loss", "Loan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Define AssetMix. Follow @klana91, Done",
+      "answers": ["Blend", "Loss", "Debt"],
+      "correctAnswerIndex": 0
+    }
+  ]
+}
+
